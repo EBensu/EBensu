@@ -12,6 +12,6 @@ Reads handwritten arithmetic and works it out.
 - 98.70% accuracy on the MNIST test set
 - Shows which pixels drove each decision and learns from corrections in the browser
 
-**Interests:** anomaly detection, explainable models, uncertainty and calibration, natural language processing, machine learning, reducing hallucinations in neural networks
+**Interests:** anomaly detection, explainable models, uncertainty and calibration, natural language processing, machine learning, reducing hallucinations in language models
 
 
